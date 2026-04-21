@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: mpc-lib
+Version: 0.1.0
+Summary: Simple MPC library
+Author: João Pedro Baltieca Garcia
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.26
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: scipy>=1.11

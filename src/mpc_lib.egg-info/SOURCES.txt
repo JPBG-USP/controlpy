@@ -1,0 +1,16 @@
+pyproject.toml
+src/controlpy/__init__.py
+src/controlpy/app.py
+src/controlpy/scara.py
+src/controlpy/vizualization.py
+src/controlpy/models/__init__.py
+src/controlpy/models/base.py
+src/controlpy/models/puma560.py
+src/controlpy/models/simple.py
+src/controlpy/mpc/__init__.py
+src/controlpy/mpc/control.py
+src/mpc_lib.egg-info/PKG-INFO
+src/mpc_lib.egg-info/SOURCES.txt
+src/mpc_lib.egg-info/dependency_links.txt
+src/mpc_lib.egg-info/requires.txt
+src/mpc_lib.egg-info/top_level.txt
